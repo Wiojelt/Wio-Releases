@@ -1,52 +1,67 @@
-# Wio
+<div align="center">
 
-Wio; kişisel IPTV listelerini, içerik keşfini ve oynatmayı telefon ile Android TV'de bir araya getiren ücretsiz bir beta uygulamasıdır. Arayüz Türkçedir. IPTV için kendi M3U veya Xtream bağlantınızı eklersiniz; katalogdaki bir yapımın oynatılması, o yapım için erişilebilir bir kaynağa bağlıdır.
+# Wio TV — LG webOS
 
-> **Beta sürümü:** Kumanda odağı, bazı kaynaklar ve dikey Shorts yönü üzerinde çalışıyoruz. Özellikle bazı cihazlarda Shorts yataya dönebilir. Hata bildirirken cihaz modelini, Wio sürümünü ve mümkünse Ayarlar → Log gönder çıktısını paylaşın. IPTV adresinizi veya parolanızı herkese açık mesajlara koymayın.
+LG webOS Akıllı TV'ler için hızlı, sade, reklamsız ve tam kumanda uyumlu kişisel medya oynatıcı.
 
-![Wio ana ekranının temsili çizimi](assets/readme/kesif.svg)
+[![Son Sürüm](https://img.shields.io/badge/S%C3%BCr%C3%BCm-v1.24.1-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
+[![Telegram Kanal](https://img.shields.io/badge/Telegram-%40wiolandcs3-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wiolandcs3)
+[![Web Sitesi](https://img.shields.io/badge/Web-wiojelt.art%2Fwiotv-0f172a?style=for-the-badge)](https://wiojelt.art/wiotv/)
 
-## Neler var?
+<br/>
 
-- **Kişisel IPTV:** M3U ve Xtream listeleriyle canlı TV, film ve diziler. Kategori ve kanal listesi cihazda saklanır; **Yenile** ile isteğiniz üzerine tekrar alınır.
-- **Katalog ve keşif:** Film, dizi, anime, çocuk ve kısa drama alanları; posterler, detaylar ve kaynağa göre oynatma.
-- **İzlemeye devam et:** Profil bazlı geçmiş ve kaydedilenler. İndirilen içerikler bağlantı yokken de açılabilir.
-- **Telefon ve TV:** Dokunma ile kumanda kullanımına uygun ayrı yerleşimler, görünür odak ve uygulama içinden ayarlanabilen tema rengi.
-- **Kaynak seçimi:** Bulunan kaynaklar arasında geçiş ve oynatıcıda ses/altyazı tercihleri. Bir yapım için kaynak bulunması garanti değildir; hata ekranındaki geri bildirim yolunu kullanabilirsiniz.
+<img src="./assets/wiotv-preview.gif" alt="Wio TV LG webOS Ekran Önizlemesi" width="900" />
 
-![Kişisel IPTV ekranının temsili çizimi](assets/readme/iptv.svg)
+</div>
 
-## Beta davetleri ve VIP
+---
 
-Hesap açarken davet kodu ilk kayıt sırasında girilir. Başarılı davet, davet eden hesaba **3 gün VIP** hakkı kazandırır; günler birikir. Beta kampanyasında davet kullanım sınırı kaldırılmıştır. Davet sayfasında kişisel kodunuzu ve sıralamanızı görebilirsiniz. Yarışma ödülleri ve dönem bilgileri uygulamadaki davet ekranında gösterilir.
+## İndir (v1.24.1)
 
-VIP şu anda geliştirme aşamasındadır. Mevcut farklardan biri oynatıcı filigranının kaldırılmasıdır; yeni ayrıcalıklar duyuruldukça açıklanacaktır. Destek seçenekleri gönüllüdür.
+| Paket | Uyumlu Modeller | İndirme |
+| :--- | :--- | :--- |
+| **UHD (`1920×1080`)** | 4K / UHD LG webOS TV (Önerilen) | [WioTV-webOS-1.24.1.ipk](https://github.com/Wiojelt/Wio-Releases/releases/download/v1.24.1/WioTV-webOS-1.24.1.ipk) |
+| **FHD (`1280×720`)** | Full HD (1080p) LG webOS TV | [WioTV-webOS-1.24.1-fhd720.ipk](https://github.com/Wiojelt/Wio-Releases/releases/download/v1.24.1/WioTV-webOS-1.24.1-fhd720.ipk) |
 
-![Davet ekranının temsili çizimi](assets/readme/davet.svg)
+**SHA-256 Doğrulama**
+- `WioTV-webOS-1.24.1.ipk`: `6d0c1d65b9d5ac80305578dbbf01b749c58c565023d219119a5b232736f5d053`
+- `WioTV-webOS-1.24.1-fhd720.ipk`: `b7dec773df4c9c6048b9e17c9a12cace2f370ebadd247afe8581104b3bc4fc25`
 
-## İndir ve geri bildirim gönder
+---
 
-[Doğrudan en güncel APK'yı indir](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/WioTV-latest.apk) · [Sürüm notları ve SHA-256 dosyaları](https://github.com/Wiojelt/Wio-Releases/releases/latest)
+## Öne Çıkan Özellikler
 
-Kurulum için APK'yı indirin. SHA-256 dosyası, indirdiğiniz dosyanın bütünlüğünü kontrol etmenize yarar. Güncellemeler uygulamanın içinden duyurulur. Android TV/box kumandasında çalışmayan bir yol bulursanız hangi ekranda hangi yön tuşuna bastığınızı da yazın.
+- **Akıllı TV için sade ve hızlı arayüz:** Standart yön tuşları ve LG Magic Remote tam uyumlu.
+- **Kesintisiz oynatma:** Canlı önizlemeden tam ekrana geçiş, en-boy oranı değiştirme, ses dili ve altyazı seçimi.
+- **Çoklu profil ve aile kontrolü:** Profil bazlı favoriler, izleme geçmişi, açılışta profil seçimi ve PIN kilidi.
+- **Özelleştirilebilir görünüm:** Sıralama seçenekleri, uzun dizilerde bölüm arama ve kişiselleştirilebilir ekran saati.
+- **Düşük bellek tüketimi:** Eski ve yeni webOS modellerinde kararlı çalışacak şekilde optimize edildi.
 
-Bu sayfadaki çizimler **temsili** ekranlardır; yayın görüntüsü, gerçek kullanıcı hesabı, özel IPTV adresi veya telifli kanal logosu içermez.
+---
 
-<details>
-<summary>Foruma kopyalanabilecek kısa tanıtım</summary>
+## Topluluk, Kurulum ve Destek
 
-**Wio beta — telefon ve Android TV için Türkçe medya uygulaması**
+Kurulum rehberi, duyurular, geri bildirim ve destek için Telegram kanallarımıza katılabilirsiniz:
 
-Kendi M3U/Xtream listenizle kişisel IPTV izleyebilir; film, dizi, anime, çocuk ve kısa drama kataloglarında içerik keşfedebilirsiniz. Profil bazlı geçmiş, indirilenler, tema rengi ve oynatıcı tercihleri bulunur. İçeriğin açılması kullanılabilir kaynağa bağlıdır.
+- **Resmi Kanal:** [@wiolandcs3](https://t.me/wiolandcs3)
+- **Yönetici / Destek:** [@wioj3lt](https://t.me/wioj3lt)
+- **Uygulama Sayfası:** [wiojelt.art/wiotv](https://wiojelt.art/wiotv/)
+- **Gizlilik Politikası:** [wiojelt.art/wiotv/privacy.html](https://wiojelt.art/wiotv/privacy.html)
+- **E-posta:** info@wiojelt.art
 
-Beta sürecinde kumanda gezinmesi ve kaynak uyumluluğu geliştiriliyor. Başarılı her davet 3 gün VIP kazandırır; beta kampanyasında davet sınırı kaldırılmıştır. Bilinen sorun: Shorts bazı dikey cihazlarda yataya dönebilir.
+---
 
-İndirme: https://github.com/Wiojelt/Wio-Releases/releases/latest/download/WioTV-latest.apk
+## Yasal Bilgilendirme
 
-Hata bildirimi: Cihaz modeli + Wio sürümü + izlediğiniz yol; mümkünse uygulamadaki “Log gönder” çıktısı. IPTV kullanıcı adı ve parolasını paylaşmayın.
+Wio TV yalnızca kişisel bir medya oynatıcı yazılımıdır. Uygulama içinde önceden yüklü hiçbir kanal, film, dizi veya medya içeriği bulunmaz. Kullanıcılar kendi yasal oynatma listelerini eklemekten kendileri sorumludur.
 
-</details>
+---
 
-## Geliştirme gündemi
+## Teşekkür ve İlham Kaynakları
 
-Kaynak doğrulaması ve kalite bilgisi, daha hızlı kaynak seçimi, TV kumandasıyla gezinme, profil/davet düzenlemeleri ve kişisel IPTV deneyimi üzerinde çalışılıyor. Geliştirme dalındaki özellikler doğrulanmadan bu sayfada yayımlanmış özellik olarak gösterilmez.
+Bu projenin geliştirme sürecinde katkı sağlayan, ilham veren açık kaynak projelere ve geliştirici topluluklarına teşekkürler:
+
+- **Oynatma & Paketleme:** [@video-dev/hls.js](https://github.com/video-dev/hls.js) · [@babel/babel](https://github.com/babel/babel) · [@evanw/esbuild](https://github.com/evanw/esbuild)
+- **LG webOS Ekosistemi & İlham:** [@webosbrew](https://github.com/webosbrew) · [@webosbrew/youtube-webos](https://github.com/webosbrew/youtube-webos) · [@webosbrew/dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop)
+- **Arayüz, Metaveri & Deneyim İlhamı:** [@ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock) · [@TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) · [@tranxuanthang/lrclib](https://github.com/tranxuanthang/lrclib) · [OpenSubtitles](https://www.opensubtitles.org/) · [TMDB](https://www.themoviedb.org/)
+- **Topluluk & Test Ekibi:** Geri bildirimleriyle uygulamayı geliştiren tüm [@Wiojelt](https://github.com/Wiojelt) ve Telegram topluluğu üyelerine teşekkürler.
