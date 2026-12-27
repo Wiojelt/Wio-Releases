@@ -17,7 +17,12 @@ jobs:
           RELEASE_TAG: ${{ github.event.release.tag_name }}
         run: |
           set -euo pipefail
-          asset="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '[.assets[].name | select(endswith(".apk")) | select(contains("-release") | not)] | if length == 1 then .[0] else error("Expected exactly one APK without -release in its name") end')"
+          count="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '[.assets[].name | select(endswith(".apk")) | select(contains("-release") | not)] | length')"
+          if [ "$count" != "1" ]; then
+            echo "Skipping alias: release has $count APKs (alias only applies to single-APK releases)."
+            exit 0
+          fi
+          asset="$(gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json assets --jq '[.assets[].name | select(endswith(".apk")) | select(contains("-release") | not)] | .[0]')"
           gh release download "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --pattern "$asset" --dir "$RUNNER_TEMP"
           cp "$RUNNER_TEMP/$asset" "$RUNNER_TEMP/WioTV-latest.apk"
           gh release upload "$RELEASE_TAG" "$RUNNER_TEMP/WioTV-latest.apk" --repo "$GITHUB_REPOSITORY" --clobber
