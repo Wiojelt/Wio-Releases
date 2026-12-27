@@ -34,7 +34,7 @@ LG webOS Akıllı TV'ler için hızlı, sade, reklamsız ve tam kumanda uyumlu k
 - **Akıllı TV için sade ve hızlı arayüz:** Standart yön tuşları ve LG Magic Remote tam uyumlu.
 - **Kesintisiz oynatma:** Canlı önizlemeden tam ekrana geçiş, en-boy oranı değiştirme, ses dili ve altyazı seçimi.
 - **Çoklu profil ve aile kontrolü:** Profil bazlı favoriler, izleme geçmişi, açılışta profil seçimi ve PIN kilidi.
-- **Özelleştirilebilir görünüm:** Sıralama seçenekleri, uzun dizilerde bölüm arama ve kişiselleştirilebilir ekran saati.
+- **Özelleştirilebilir görünüm:** Kişiselleştirilebilir arayüz seçenekleri.
 - **Düşük bellek tüketimi:** Eski ve yeni webOS modellerinde kararlı çalışacak şekilde optimize edildi.
 
 ---
@@ -64,4 +64,4 @@ Bu projenin geliştirme sürecinde katkı sağlayan, ilham veren açık kaynak p
 - **Oynatma & Paketleme:** [@video-dev/hls.js](https://github.com/video-dev/hls.js) · [@babel/babel](https://github.com/babel/babel) · [@evanw/esbuild](https://github.com/evanw/esbuild)
 - **LG webOS Ekosistemi & İlham:** [@webosbrew](https://github.com/webosbrew) · [@webosbrew/youtube-webos](https://github.com/webosbrew/youtube-webos) · [@webosbrew/dev-manager-desktop](https://github.com/webosbrew/dev-manager-desktop)
 - **Arayüz, Metaveri & Deneyim İlhamı:** [@ajayyy/SponsorBlock](https://github.com/ajayyy/SponsorBlock) · [@TeamNewPipe/NewPipe](https://github.com/TeamNewPipe/NewPipe) · [@tranxuanthang/lrclib](https://github.com/tranxuanthang/lrclib) · [OpenSubtitles](https://www.opensubtitles.org/) · [TMDB](https://www.themoviedb.org/)
-- **Topluluk & Test Ekibi:** Geri bildirimleriyle uygulamayı geliştiren tüm [@Wiojelt](https://github.com/Wiojelt) ve Telegram topluluğu üyelerine teşekkürler.
+- **Topluluk & Test Ekibi:** Geri bildirimleriyle uygulamayı geliştiren tüm topluluk üyelerine teşekkürler.
