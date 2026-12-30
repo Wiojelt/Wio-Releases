@@ -2,44 +2,68 @@
 
 # Wio
 
-Telefon, tablet ve LG webOS televizyonlar için reklamsız, sade bir medya oynatıcı.
+Android TV, telefon, tablet ve LG webOS televizyonlar için reklamsız, sade bir medya oynatıcı.
 
-[![Android](https://img.shields.io/badge/Android%20%26%20Android%20TV-v1.0.0-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Wiojelt/Wio-Releases/releases/tag/android-v1.0.0)
-[![LG webOS](https://img.shields.io/badge/LG%20webOS-v1.24.1-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/tag/v1.24.1)
+[![Android TV & Mobil](https://img.shields.io/badge/Android%20TV%20%26%20Mobil-v1.0.1-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
+[![LG webOS](https://img.shields.io/badge/LG%20webOS-v1.24.2-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-%40wiolandcs3-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wiolandcs3)
 
-[Android ](#android) · [LG webOS](#lg-webos) · [Kurulum](#kurulum) · [Destek](#destek)
+[Android TV](#android-tv) · [Android Mobil](#android-telefon-ve-tablet) · [LG webOS](#lg-webos) · [Kurulum](#kurulum) · [Destek](#destek)
 
 </div>
 
 ---
 
-## Android 
+## Android TV
 
 <div align="center">
-<img src="./assets/wio-android-preview.gif" alt="Wio Android ekran önizlemesi" width="900" />
+<img src="./assets/wio-tv-preview.gif" alt="Wio Android TV ekran önizlemesi" width="900" />
 </div>
 
-Tek uygulama, her ekran: telefonda dokunarak, televizyonda kumandayla kullanılır.
+Android TV, Google TV, Nvidia Shield, Mi Box ve Amazon Fire TV cihazları için kumanda odaklı olarak hazırlanmıştır.
 
-### İndir · v1.0.0
+### İndir · v1.0.1 *(Kalıcı Son Sürüm Bağlantıları)*
 
 | Dosya | Hangi cihaz için | Boyut |
 | :--- | :--- | :--- |
-| [**Wio-Android-arm64-v8a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-arm64-v8a.apk) | Güncel telefon, tablet ve Android cihazları **(önerilen)** | 50.3 MB |
-| [**Wio-Android-armeabi-v7a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-armeabi-v7a.apk) | Eski cihazlar  | 49.0 MB |
+| [**Wio-TV-arm64-v8a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-TV-arm64-v8a.apk) | Nvidia Shield, Google TV, Mi Box, Fire TV 4K Max ve güncel TV kutuları **(önerilen)** | 77.5 MB |
+| [**Wio-TV-armeabi-v7a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-TV-armeabi-v7a.apk) | Eski Fire Stick ve 32-bit TV kutuları | 74.6 MB |
+
+> Bu bağlantılar her yeni sürümde otomatik olarak en güncel dosyayı verir; Downloader kodunuzu yeniden oluşturmanız gerekmez.
+
+### Neler var
+
+- **Kumanda ile akıcı gezinme:** Tüm ekranlar yön tuşlarıyla tek basışta açılır, seçili kart her zaman belirgindir.
+- **Canlı TV ve günün maçları:** Kategorilere ayrılmış kanallar, yayın akışı ve canlı yayınlarda hızlı kanal değiştirme.
+- **Platformlar ve Ekstra:** Film ve dizi rafları, YouTube, Twitch, Kick, Müzik ve Kısa Drama tek yerde.
+- **Telefonla kumanda:** Aynı ağdaki Wio Mobil uygulaması üzerinden TV'yi dokunmatik kumanda ve klavye olarak kontrol edebilirsiniz.
+- **Profiller:** Açılışta profil seçimi, profile özel favoriler, izleme geçmişi ve 24 saatlik misafir modu.
+
+---
+
+## Android Telefon ve Tablet
+
+<div align="center">
+<img src="./assets/wio-android-preview.gif" alt="Wio Android Mobil ekran önizlemesi" width="900" />
+</div>
+
+Telefon ve tabletler için dokunmatik ekrana özel sade tasarım.
+
+### İndir · v1.0.1 *(Kalıcı Son Sürüm Bağlantıları)*
+
+| Dosya | Hangi cihaz için | Boyut |
+| :--- | :--- | :--- |
+| [**Wio-Android-arm64-v8a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-Android-arm64-v8a.apk) | Güncel Android telefon ve tabletler **(önerilen)** | 50.4 MB |
+| [**Wio-Android-armeabi-v7a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-Android-armeabi-v7a.apk) | Eski 32-bit Android telefon ve tabletler | 49.0 MB |
 
 Hangisini seçeceğinizden emin değilseniz önce **arm64-v8a** sürümünü deneyin. "Uygulama yüklenmedi" uyarısı alırsanız **armeabi-v7a** sürümünü kurun.
 
 ### Neler var
 
-- **Profiller:** Açılışta profil seçimi; her profilin kendi favorileri ve izleme geçmişi.
-- **Canlı TV:** Kategorilere ayrılmış kanallar, kanal logoları ve yayın akışı.
-- **Film ve diziler:** Kategori rafları, sıralama, yıla göre filtreleme ve yeni bölümler için takvim.
-- **Platformlar:** YouTube, Twitch ve Kick canlı yayınları uygulamanın içinden.
-- **Müzik:** Eşzamanlı şarkı sözleri ve ekranı dolduran Ambiyans görünümü.
-- **Oynatıcı:** Altyazı, ses dili ve kalite seçimi; alt çubuktaki düğmeleri isteğinize göre düzenleyebilirsiniz.
-- **Android TV:** Tüm ekranlar kumandanın yön tuşlarıyla gezilebilir, seçili öğe her zaman belirgindir.
+- **Profiller ve bulut eşitleme:** Kaldığınız yerden telefon, tablet ve televizyonda devam edin.
+- **Film, dizi ve yayın takvimi:** Sıralama, yıl filtresi, yeni bölüm ve spor takvimi.
+- **Müzik ve Ambiyans:** Eşzamanlı şarkı sözleri, kayıpsız ses ve ekranı dolduran ambiyans görünümü.
+- **TV kumandası:** Aynı Wi-Fi ağındaki Wio Android TV'ye QR kod ile bağlanıp telefonunuzu kumanda olarak kullanabilirsiniz.
 
 ---
 
@@ -51,12 +75,12 @@ Hangisini seçeceğinizden emin değilseniz önce **arm64-v8a** sürümünü den
 
 LG akıllı televizyonlar için ayrı olarak hazırlanan **Wio TV**, standart kumanda ve Magic Remote ile tam uyumludur.
 
-### İndir · v1.24.1
+### İndir · v1.24.2
 
-| Dosya | Hangi televizyon için |
-| :--- | :--- |
-| [**WioTV-webOS-1.24.1.ipk**](https://github.com/Wiojelt/Wio-Releases/releases/download/v1.24.1/WioTV-webOS-1.24.1.ipk) | 4K / UHD LG televizyonlar **(önerilen)** · arayüz `1920×1080` |
-| [**WioTV-webOS-1.24.1-fhd720.ipk**](https://github.com/Wiojelt/Wio-Releases/releases/download/v1.24.1/WioTV-webOS-1.24.1-fhd720.ipk) | Full HD LG televizyonlar · arayüz `1280×720` |
+| Dosya | Hangi televizyon için | Boyut |
+| :--- | :--- | :--- |
+| [**WioTV-webOS-1.24.2.ipk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/WioTV-webOS-1.24.2.ipk) | 4K / UHD LG televizyonlar **(önerilen)** · arayüz `1920×1080` | 2.0 MB |
+| [**WioTV-webOS-1.24.2-fhd720.ipk**](https://github.com/Wiojelt/Wio-Releases/releases/latest/download/WioTV-webOS-1.24.2-fhd720.ipk) | Full HD LG televizyonlar · arayüz `1280×720` | 2.0 MB |
 
 ### Neler var
 
@@ -74,6 +98,12 @@ LG akıllı televizyonlar için ayrı olarak hazırlanan **Wio TV**, standart ku
 2. Dosyayı açın; istenirse tarayıcınıza "bilinmeyen uygulamaları yükleme" izni verin.
 3. **Yükle**'ye dokunun.
 
+**Android TV, Nvidia Shield, Google TV ve Amazon Fire Stick**
+1. Televizyona Play Store veya Amazon Appstore'dan **Downloader** (AFTVnews) uygulamasını kurun.
+2. Downloader adres çubuğuna cihazınıza uygun kalıcı bağlantıyı (veya güncel Downloader kodunu) yazıp **Go**'ya basın.
+3. İndirme bitince **Yükle**'yi seçin.
+   - Güncel 64-bit TV / Shield / Fire TV 4K Max: `https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-TV-arm64-v8a.apk`
+   - Eski 32-bit Fire Stick / TV Box: `https://github.com/Wiojelt/Wio-Releases/releases/latest/download/Wio-TV-armeabi-v7a.apk`
 
 **LG webOS**
 
@@ -88,10 +118,12 @@ LG akıllı televizyonlar için ayrı olarak hazırlanan **Wio TV**, standart ku
 
 | Dosya | SHA-256 |
 | :--- | :--- |
-| `Wio-Android-arm64-v8a.apk` | `6be80aa433194ec54e7a661ee8881a3b19810ce56ae55d756b2046bd4c294a3a` |
-| `Wio-Android-armeabi-v7a.apk` | `4fd30ca2dc5b030ad958aeeddb37bd6ce1ee1b2c769a4ae9d0439c62e74ce9b9` |
-| `WioTV-webOS-1.24.1.ipk` | `6d0c1d65b9d5ac80305578dbbf01b749c58c565023d219119a5b232736f5d053` |
-| `WioTV-webOS-1.24.1-fhd720.ipk` | `b7dec773df4c9c6048b9e17c9a12cace2f370ebadd247afe8581104b3bc4fc25` |
+| `Wio-TV-arm64-v8a.apk` | `14eda6e2b88e94d67e2813b4ef9adb8dbcb801b4307446e01f45599b477fc984` |
+| `Wio-TV-armeabi-v7a.apk` | `c7a84f304882ccb37491ef9fd2dccf078d0ad04483cdf47cc2e09607693bbd33` |
+| `Wio-Android-arm64-v8a.apk` | `9765487edd8450a0d3f35b742a4e0713a580419d15e306b1dca712169d995c61` |
+| `Wio-Android-armeabi-v7a.apk` | `c7ac83bb5c37ae66ab3444423ec2233e61124ca57016b284019cb4c0b390bcdb` |
+| `WioTV-webOS-1.24.2.ipk` | `25da82bfdd64d06da9d323af3c6e38d2dd409b45b240deab8746e67c66109d8e` |
+| `WioTV-webOS-1.24.2-fhd720.ipk` | `877b461cda14a19fcf2adc987788b8756066ee77282ba4815b11f89f1fe8d08c` |
 
 Windows: `certutil -hashfile DOSYA_ADI SHA256` · macOS / Linux: `shasum -a 256 DOSYA_ADI`
 
