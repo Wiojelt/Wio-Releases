@@ -8,16 +8,16 @@ Telefon, tablet, Android TV ve LG webOS televizyonlar için reklamsız, sade bir
 [![LG webOS](https://img.shields.io/badge/LG%20webOS-v1.24.1-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/tag/v1.24.1)
 [![Telegram](https://img.shields.io/badge/Telegram-%40wiolandcs3-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wiolandcs3)
 
-[Android ve Android TV](#android-ve-android-tv) · [LG webOS](#lg-webos) · [Kurulum](#kurulum) · [Destek](#destek)
+[Android ](#android) · [LG webOS](#lg-webos) · [Kurulum](#kurulum) · [Destek](#destek)
 
 </div>
 
 ---
 
-## Android ve Android TV
+## Android 
 
 <div align="center">
-<img src="./assets/wio-android-preview.gif" alt="Wio Android TV ekran önizlemesi" width="900" />
+<img src="./assets/wio-android-preview.gif" alt="Wio Android ekran önizlemesi" width="900" />
 </div>
 
 Tek uygulama, her ekran: telefonda dokunarak, televizyonda kumandayla kullanılır.
@@ -26,8 +26,8 @@ Tek uygulama, her ekran: telefonda dokunarak, televizyonda kumandayla kullanıl�
 
 | Dosya | Hangi cihaz için | Boyut |
 | :--- | :--- | :--- |
-| [**Wio-Android-arm64-v8a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-arm64-v8a.apk) | Güncel telefon, tablet ve Android TV cihazları **(önerilen)** | 50.3 MB |
-| [**Wio-Android-armeabi-v7a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-armeabi-v7a.apk) | Eski telefonlar ve uygun fiyatlı TV kutuları | 49.0 MB |
+| [**Wio-Android-arm64-v8a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-arm64-v8a.apk) | Güncel telefon, tablet ve Android cihazları **(önerilen)** | 50.3 MB |
+| [**Wio-Android-armeabi-v7a.apk**](https://github.com/Wiojelt/Wio-Releases/releases/download/android-v1.0.0/Wio-Android-armeabi-v7a.apk) | Eski cihazlar  | 49.0 MB |
 
 Hangisini seçeceğinizden emin değilseniz önce **arm64-v8a** sürümünü deneyin. "Uygulama yüklenmedi" uyarısı alırsanız **armeabi-v7a** sürümünü kurun.
 
@@ -74,9 +74,6 @@ LG akıllı televizyonlar için ayrı olarak hazırlanan **Wio TV**, standart ku
 2. Dosyayı açın; istenirse tarayıcınıza "bilinmeyen uygulamaları yükleme" izni verin.
 3. **Yükle**'ye dokunun.
 
-**Android TV ve TV kutuları**
-1. Televizyona Play Store'dan **Downloader** uygulamasını kurun.
-2. Downloader'a APK indirme bağlantısını yazın, dosya inince **Yükle**'yi seçin.
 
 **LG webOS**
 
