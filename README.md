@@ -2,7 +2,7 @@
 
 # Wio
 
-Telefon, tablet, Android TV ve LG webOS televizyonlar için reklamsız, sade bir medya oynatıcı.
+Telefon, tablet ve LG webOS televizyonlar için reklamsız, sade bir medya oynatıcı.
 
 [![Android](https://img.shields.io/badge/Android%20%26%20Android%20TV-v1.0.0-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Wiojelt/Wio-Releases/releases/tag/android-v1.0.0)
 [![LG webOS](https://img.shields.io/badge/LG%20webOS-v1.24.1-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/tag/v1.24.1)
