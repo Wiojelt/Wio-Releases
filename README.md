@@ -4,7 +4,7 @@
 
 Android TV, telefon, tablet ve LG webOS televizyonlar için reklamsız, sade bir medya oynatıcı.
 
-[![Android TV & Mobil](https://img.shields.io/badge/Android%20TV%20%26%20Mobil-v1.0.1-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
+[![Android TV & Mobil](https://img.shields.io/badge/Android%20TV%20%26%20Mobil-v1.2.1-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
 [![LG webOS](https://img.shields.io/badge/LG%20webOS-v1.24.2-6366f1?style=for-the-badge)](https://github.com/Wiojelt/Wio-Releases/releases/latest)
 [![Telegram](https://img.shields.io/badge/Telegram-%40wiolandcs3-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/wiolandcs3)
 
@@ -22,7 +22,7 @@ Android TV, telefon, tablet ve LG webOS televizyonlar için reklamsız, sade bir
 
 Android TV, Google TV, Nvidia Shield, Mi Box ve Amazon Fire TV cihazları için kumanda odaklı olarak hazırlanmıştır.
 
-### İndir · v1.0.1 *(Kalıcı Son Sürüm Bağlantıları)*
+### İndir · v1.2.1 *(Kalıcı Son Sürüm Bağlantıları)*
 
 | Dosya | Hangi cihaz için | Boyut |
 | :--- | :--- | :--- |
@@ -49,7 +49,7 @@ Android TV, Google TV, Nvidia Shield, Mi Box ve Amazon Fire TV cihazları için 
 
 Telefon ve tabletler için dokunmatik ekrana özel sade tasarım.
 
-### İndir · v1.0.1 *(Kalıcı Son Sürüm Bağlantıları)*
+### İndir · v1.2.1 *(Kalıcı Son Sürüm Bağlantıları)*
 
 | Dosya | Hangi cihaz için | Boyut |
 | :--- | :--- | :--- |
@@ -118,10 +118,10 @@ LG akıllı televizyonlar için ayrı olarak hazırlanan **Wio TV**, standart ku
 
 | Dosya | SHA-256 |
 | :--- | :--- |
-| `Wio-TV-arm64-v8a.apk` | `14eda6e2b88e94d67e2813b4ef9adb8dbcb801b4307446e01f45599b477fc984` |
-| `Wio-TV-armeabi-v7a.apk` | `c7a84f304882ccb37491ef9fd2dccf078d0ad04483cdf47cc2e09607693bbd33` |
-| `Wio-Android-arm64-v8a.apk` | `9765487edd8450a0d3f35b742a4e0713a580419d15e306b1dca712169d995c61` |
-| `Wio-Android-armeabi-v7a.apk` | `c7ac83bb5c37ae66ab3444423ec2233e61124ca57016b284019cb4c0b390bcdb` |
+| `Wio-TV-arm64-v8a.apk` | `10667428783f73766cacb2d85b12519996586b76dbaf453610b9c502d3a146c2` |
+| `Wio-TV-armeabi-v7a.apk` | `480893ad0f54b7b010b93f1af64771fb0745643a49b3e959c64d2779254af670` |
+| `Wio-Android-arm64-v8a.apk` | `cbf144fa4b1c9b2bbe092d019968ebe052ae8d5e59a6263bab685c5334d6c46e` |
+| `Wio-Android-armeabi-v7a.apk` | `6c9b4e86e535d8c72a90b2dfbd18900d831410197881bfdeabbea9f324ee3aad` |
 | `WioTV-webOS-1.24.2.ipk` | `25da82bfdd64d06da9d323af3c6e38d2dd409b45b240deab8746e67c66109d8e` |
 | `WioTV-webOS-1.24.2-fhd720.ipk` | `877b461cda14a19fcf2adc987788b8756066ee77282ba4815b11f89f1fe8d08c` |
 
